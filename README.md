@@ -22,7 +22,7 @@ For more examples and API documentation, see [Usage Documentation](docs/usage.md
 
 ## Manual Integration
 
-Download [same.h](https://github.com/DanielArndt0/same/blob/main/include/same.h) from the repository and add it to your project's include directory.
+Download [same.h](https://github.com/ccl-libs/same/blob/main/include/same.h) from the repository and add it to your project's include directory.
 
 Include the header using `#include "same.h"`. No separate compilation is required.
 
@@ -37,7 +37,7 @@ include(FetchContent)
 
 FetchContent_Declare(
     same
-    GIT_REPOSITORY https://github.com/DanielArndt0/same.git
+    GIT_REPOSITORY https://github.com/ccl-libs/same.git
     GIT_TAG v1.0.0
 )
 
